@@ -1,0 +1,1162 @@
+text,label,notes
+"Is it just me, or has anyone else noticed a real shift, not just in this sub, but in Notion in general? We all know AI is here, and I’m genuinely an advocate for it. I like that it bridges the gap to so many things. But because it’s new and shiny, it’s everywhere right now. I’m okay with that; we all know that’s just how it is.
+
+What I miss is what this place used to be. Gone are the days when you’d come here to share your ideas, your issues, or just general enthusiasm for Notion. Now it feels like nothing but promos and AI-built, over-engineered pages that actually reduce organisation and productivity because there are nine million things crammed onto the landing page. Over the years, I’ve built my own pages with a ton of help from fellow Notion fans here, fixing issues, finding workarounds for things I wanted my setup to do. Now it feels like you just get drowned out in a vast ocean of AI slop, with no one really caring about your opinion. My home feed is wall-to-wall. “I built the ultimate Life OS / Productivity page.”
+
+I do have one real question, though. As someone who’s loved Notion for nearly 8 years, I’m sadly starting to look for something different. I love the idea of keeping files local, and since Notion is pushing AI so hard with no toggle to switch it off, I wanted to get into Obsidian, but it looks like a learning curve I don’t really have time for, given it’d mean rebuilding my whole productivity system. Notion works perfectly, honestly. I just feel like trying something new. Has anyone used anything other than Obsidian, or stuck out the learning curve and found it worth it?
+
+Is it just me, or has anyone else noticed a real shift, not just in this sub, but in Notion in general? We all know AI is here, and I’m genuinely an advocate for it. I like that it bridges the gap to so many things. But because it’s new and shiny, it’s everywhere right now. I’m okay with that; we all know that’s just how it is.
+
+What I miss is what this place used to be. Gone are the days when you’d come here to share your ideas, your issues, or just general enthusiasm for Notion. Now it feels like nothing but promos and AI-built, over-engineered pages that actually reduce organisation and productivity because there are nine million things crammed onto the landing page. Over the years, I’ve built my own pages with a ton of help from fellow Notion fans here, fixing issues, finding workarounds for things I wanted my setup to do. Now it feels like you just get drowned out in a vast ocean of AI slop, with no one really caring about your opinion. My home feed is wall-to-wall. “I built the ultimate Life OS / Productivity page.”
+
+I do have one real question, though. As someone who’s loved Notion for nearly 8 years, I’m sadly starting to look for something different. I love the idea of keeping files local, and since Notion is pushing AI so hard with no toggle to switch it off, I wanted to get into Obsidian, but it looks like a learning curve I don’t really have time for, given it’d mean rebuilding my whole productivity system. Notion works perfectly, honestly. I just feel like trying something new. Has anyone used anything other than Obsidian, or stuck out the learning curve and found it worth it?
+
+",question,
+Been working on a Notion tracker that needed to automatically flag entries as overdue but only when the deadline has actually passed and the item isn't already resolved. Sharing the formula here because it took me a bit to get right and I figured someone else might find it useful.,showcase,
+"i keep seeing these polished dashboards and wonder if we're all just doing busywork. Hours spent organizing, but does it actually help you get real work done?
+
+for business, sure. But for personal use—is it actually useful, or just a pretty hobby?
+
+what do you actually use it for? Beyond the fancy templates",question,
+"albeit that connect being made rather crudely in terms of the granularity with which you can direct an email thread into Notion itself.
+
+That said, the product is very very slow and while I am continuing to use it with success, it’s been in beta for a long time and seemingly has not been updated for many months.
+
+Not really sure what my question is other than does anyone think the Notion Mail product has basically been mothballed? Would be a shame if so because I personally would actually like to see and would benefit from a proper non-beta version or at the very least SOME updates to prevent it from degrading.",question,
+"Hi everyone,
+
+I’m running into a frustrating issue with a database table I created in Notion.
+
+The table is too wide, which causes an ugly horizontal scrollbar to appear at the bottom. I want to make the table fit nicely on the page and get rid of this scrollbar, but I can't seem to find a ""set table width"" option.
+
+Surprisingly, when I open the exact same page in Google Chrome, it looks perfectly fine (no scrollbar). However, in Notion, the scrollbar is there and looks terrible.
+
+r/Notion - How to fix/hide horizontal scrollbar on Notion Database Table? (Looks fine in Chrome, broken in other browser)
+How can I adjust or lock the width of a database table to avoid horizontal scrolling?
+
+Any help or workarounds would be greatly appreciated! Thanks in advance.???",question,
+"I'm curious how freelancers here use Notion to run their business.
+
+Do you manage everything inside Notion, or do you combine it with tools like Google Sheets, Trello, ClickUp, or invoicing software?
+
+What's the most frustrating part of your current setup?
+
+For example:
+
+• Tracking client information
+• Following up with leads
+• Managing invoices and payments
+• Knowing who hasn't paid yet
+• Tracking project status across multiple clients
+• Reporting on revenue or outstanding payments
+
+I'm trying to understand the biggest workflow gaps freelancers run into when using Notion for business management.
+
+Would love to hear what's working well and what's not.",question,
+"Used to use these areas for sort of a page definition constructed by other properties, and it used to look really nice where each pinned property would hug the contents, but now everything seems to have a min width and I think it looks pretty dreadful.
+
+Anyone else getting this?",question,
+"I have a page with daily “to-dos” a would love if I could in some way make a streak where it shows the number and the number increases with the daily page duplicate. Does that make any sense? It’s difficult to explain but if you know what I mean, then i guess my question is: is that possible?
+
+The to-dos are the same every day so it’s a page that duplicates every day, so I can check it off and move on (still confusing I know)",question,
+"I have multiple email accounts that use multiple different inboxes. My work and lifelong personal email (Yahoo) inboxes are both in Outlook. I can’t link any automations to my personal email because of the confidential work emails in the same inbox and Outlook / Yahoo don’t allow a lot of automations. I’m therefore in the process of migrating over to Gmail for personal as Yahoo is very much on its way out and has paywalled features as a last ditch survival attempt.
+
+When I saw Notion Mail I hoped it could act like a separate, completely private inbox only utilised by me, that I could just forward all my actionable emails to from my other accounts to keep everything separate. Whenever I receive something that needs actioning, I’d forward it to my Notion Mail. When I sit down to do my weekly email review, I’d save a ton of hassle not having have to trawl through 3 inboxes of clutter and spam.
+
+The fact that it is tied to Gmail though does unfortunately mean it’s not worked as I hoped.
+
+I’m wondering if it’s still possible to set it up like this though? Is there any way I can set up Notion Mail to be a standalone inbox, not linked to my Gmail?
+
+Thanks!",question,
+"I’m interested in creating a rewards system so that each task counts towards a reward. If possible, I would like to trigger an automation for this system that send me a notification or message once complete. Any ideas :)
+
+I also want to customize the color and other features. I want it all pinkkkkkkk! Besides the background text, callouts, and pictures, what else can I customize?",question,
+"Which one do you prefer? Notion or Kiro?
+Which one would you recommend? For someone who doesn't know much about coding and wants a space like Chatgpt or Claude to just type prompts and not get into a specialized coding environment!",question,
+Currently making a notion guide for beginners &amp,showcase,
+"Okay so I'm actually not sure if I used the correct terms on the title since I'm not too familiar with it. Anyways, I'm having a problem with the calendar event colors.
+
+In the video, you could clearly see that the calendar event color is purple since that indicates ""assignments"" for me. I actually did not put that as its color when I first synced notion to notion calendar, it was purple to begin with.
+
+Once I exit notion calendar, go to notion, and click on ""manage in calendar,"" the color becomes yellow which bothers me. I have to manually click on the event, hide the yellow colored calendar, then it becomes purples again. If I click ""manage in calendar"" again, it'll just reset and be yellow again!
+
+An easy but annoying solution to this is to just not click on ""manage in calendar,"" but It'd be really nice if there's a way to change its color! Also, I don't want to open my windows search just for notion calendar when there's a ""manage in calendar"" button in notion itself. This may not be a big deal, but any solution/advice will be appreciated! Thank you.",question,
+"I’m interested in creating a rewards system so that each task counts towards a reward. If possible, I would like to trigger an automation for this system that send me a notification or message once complete. Any ideas :)
+
+I also want to customize the color and other features. I want it all pinkkkkkkk! Besides the background text, callouts, and pictures, what else can I customize?",question,
+"is this a bug ? how to undo this? when checking box it highlights entire box, this recently started happening",question,
+"First of all, I know this is an open ended question and a few audit questions could be:
+
+
+Does it solve the real problem?
+
+Is it scalable?,
+
+Etc
+
+
+However, it's not really simple, is it!
+
+
+Yes, it solves real problem, but again it's not perfect, it's iteration 1, the output aren't perfect. ...
+
+
+2. Yes it is, checked various edge cases, and factored in permissions and operational ergonomics, multi platform integrated.
+
+
+
+Furthermore, I do know the answer also maybe, it can be more, dog food it, keep on iterating n all.
+
+
+Also, I am somewhat disheartened, like just factually saying I do know things, tech, various platforms, finance, real ex, operations, lead, content, strategy, obviously scattered maybe not linear otherwise the reality would have agreed, obviously. Not only narrowed to Notion. Job, freelance, both are hard to get and maintain and what not, maybe have taken too much as have various rules and guidelines.
+
+
+Maybe I just wanna talk, can we discuss these things (again if wrong, and considering the amount of rules various sub reddits have these days, something would be off, also they say whatever deem as harassment will be considered like that, but I don't have any intention whatsoever so feel free to remove ig).
+
+
+Any Notion developers, consultants here, anything personal ex wanna share my people?
+
+
+
+
+Also not selling, not even comfortable with sharing otherwise would have shared loom or something.",question,
+"I've been trying to build a proper content inspiration system in Notion for months but kept hitting the same wall: my actual saves are scattered across Reddit, Twitter, Instagram, and TikTok, and getting them into Notion requires way too many manual steps. I'd save something useful, forget about it, stumble on it six months later, and by then the context was completely gone.
+
+What's been helping me lately is a tool called instavault [dot] co that pulls all your social saves into one searchable place and exports directly to Notion. Not perfect (the AI categorization can be hit or miss on niche topics) but it's drastically cut down the gap between ""I saved this"" and ""I actually used this in a project.""
+
+The bigger realization though: format matters more than the tool. When I dump saves into Notion I get overwhelmed fast unless each entry has a short ""why I saved this"" property. Even just one sentence. That single field turns a database from another pile into something I actually return to.
+
+Curious how others handle the social-to-Notion pipeline. Do you manually curate, use some automation, or just accept that 90% of saves are throwaway?",question,
+"Anyone have a good reading tracker?
+Specifically for rating books and personal reflection.",question,
+"Has anybody experience with a ticketing system in Notion, including the conversations by mail?
+
+Now we still paste the requests and answers from our inbox, and then an agent does the labelling. But of course the pasting is stupid. We just don't know how to connect it all. We could use some tips!
+
+Ah, maybe important: our inbox is highly protected and we don't want to send emails from a gmail address. A forward rule is possible, or we could keep a gmail in cc.",question,
+"It’s been driving me crazy for ages that the buttons in databases on private pages simply don’t work
+
+Just so you understand, I’ve found a few ways to place buttons in databases using sync blocks and dashboards, which allowed them to be used
+
+Please tell me, Notion, when you remove features, could you at least warn us that these features aren’t permanent?",complaint,
+"Hello im new to notion and have been looking up tutorial and googling things to make database for me and my friends to find new movies/books and for me to make my lists of grouping things together.
+
+The other day i made it published and share with my friend so we can find movies to watch. It looked good on the computer but on the phone it shows this (dont know how to upload image on my phone. Picture was after relation proterty it shows add page) which is from a page inside a database. Is there a way to have it stop doing that on the phone and have it cleaned like on the computer without the ""add page"" to it.
+
+The publish page is set to people can view and comment only.
+
+And then side question is there a way to allow people to edit a proterty but not all of them some friends arent good with computers and stuff like notion but wanted to see if they could mark stuff they read or watched.
+
+So i made a proterty with there name and pick the muti-selected option but only way i found for them to edit it is if i let them edit everything which had them accidently moving everything around",question,
+"Hey guys! New to notion here
+
+I'm trying to built a simple certificate and Testimonial viewer using notion as a front end and Google drive as a back end
+
+But when I do it, notion throw back the ""Go online to view this image"" error. Anyone know what's the issue and how to fix it?",question,
+"I use Notion Free, never used the Notion AI features. I have a Claude Pro plan and figured I could try using Claude to pull basic information from Notion using the official MCP. However, whenever I ask Claude to pull information like ""check all my tasks due today, and add up their size"" it says it can't search Notion in that way, it can only use semantic search.
+
+Am I doing something wrong? I tried researching and the Notion MCP page itself says it should be able to do actual queries: https://developers.notion.com/guides/mcp/mcp-supported-tools#search-notion-and-connected-sources",question,
+"I am trying to migrate my product and customer ledgers from Excel into Notion databases. While I was able to easily transfer all the standard properties via copy-paste, I realized that you cannot simply copy and paste into a Relation property. When I select the relation cells and press Ctrl+V, the area highlights in blue, but nothing actually gets pasted.
+
+I checked the official documentation, and it seems like relations can't be mapped using the CSV merge feature either. Does this mean I have to manually link every single item between these two massive databases one by one? The Excel sheet I want to migrate has nearly 1,000 records, so doing this manually is out of the question. Please help!
+
+What I want to achieve is very simple: I just want to copy the ""Name"" column from the Customer DB and paste it directly into the already existing Relation property (which is set up as a two-way relation) in the Product DB.
+
+(Note: English is not my first language, so I used Gemini to translate this. I hope it makes sense! Thanks in advance.)",question,
+"I've been trying to make Notion my main productivity hub for a while now and I keep hitting the same wall. I set up what feels like a really solid system, databases linked together, a daily tasks view, priority filters, all of it. But after a week or two I slowly stop updating it and drift back to writing things on paper or using a simpler todo app.
+
+Curious whether this is a common experience or if I'm just building setups that are too complicated to maintain. Do you find that simpler Notion setups work better for staying consistent, or did it just take time before using it felt like second nature?
+
+Also wondering whether people use Notion as their only task management tool or pair it with something else. I've seen people mention keeping Notion for projects and notes but using a lightweight app for quick daily tasks.
+
+Would love to hear what your actual day to day workflow looks like if you're someone who has made Notion genuinely stick long term. Not looking for template recommendations, more just curious about the habits and mindset shifts that made it click for you.",question,
+is notion down today??,question,title-only post (no body text)
+"Can you guys put back how pages were before: remove 'View details', un-wrap pinned properties, and bring back the sidebar for customize layout--it is messing up the looks of things. The same is also showing for database view, a formula could be showing and have 1 word, yet there is still extra space.
+
+The view details were already like that for mobile & doesn't make sense for also including text on desktop. Anyone else dislike this update or no?",question,
+"I usually don’t have issues with Notion as a whole, but for a few days now, it’s been a bit of a pain in the a** (pardon my language, it’s just been especially buggy right now when I need it to do something for my job).
+
+Problem #1: copy/pasting images from a website to Notion simply doesn’t work or takes more than ten minutes, which isn’t normal. If I download the pic and then upload it on my Notion page, it works. Minor problem, not end of world, mostly annoying.
+
+Problem #2: unable to save my page even though there’s no issue with my internet connection (I checked). Would be an annoyance if it wasn’t for the fact that it looks like it lost me 5 database entries (and there’s info in each of these entries’ page) and that it’s for work.
+
+I know these are not end-of-the-world issues, but it is annoying af, especially when it’s not a one off.",complaint,
+"Do any of you use notion for tracking workouts??
+Essentially the description, curious if other people are using notion for tracking workouts?
+
+I have a product that’s well established, and convert hand written/typed Freeform workout notes into workout data (think graphs, personal records type stuff)
+
+A few of my users have asked whether I could integrate notion into my product to automatically process their workouts straight from notion
+
+But wanted to ask a broader audience before committing to the task in hand",question,
+"Some people have already mastered the program, so it might seem easy to them now. I consider myself a master of it today, but I found it quite hard to learn in the beginning—for me, it was definitely an 8 out of 10 on the difficulty scale! My biggest roadblocks were outdated tutorial videos and just trying to figure out what a database actually was.
+
+Biggest Roadblock- Outdated videos
+
+And trying to figured out what a database was.
+
+I want to reach a wider audience to hear about your experiences. For people who have ADHD or just have a lot on their plate: how hard is it really? I want to set up my students for a realistic situation. Trying to learn a million things at once while working full-time is incredibly HARD, but I want to know exactly how hard it gets for you, and what your biggest roadblocks are.",question,
+What’s something you used to do in Notion that you no longer need?,question,
+"Hello all,
+
+I reached the Notion blocks limit and didn't realize that I had my work email on both workspaces so I took it off and left my personal. All of the content has since then disappeared. My main email shows the two workspaces, but all of the pages are gone. I'm absolutely devastated, I've put a lot of love and time into those spaces. I tried adding the work email back but it won't show up.
+
+Does anyone have a solution, or way to contact support? Please let me know.",question,
+"Outline: generate a notion page within a database entry to print out and use.
+
+I have a database that we put in several fields of data...address's, some financial figures, etc....I would love to learn how to open one of the database entries (address) and have the option to ""Generate Document"" so to say that would pull info from specific fields.
+
+For instance if I have and entry in the database that has Property Address > Contractor Name> Initial Bid > Signed Bid Amount> Start Date> Updated Change Order amount > Completion Date......to click and generate a report or page based on data in those fields when I am ready. For instance I may change the field labeled ""Change Order Amount"" or ""Completion Date"". So I need to have a report of some sorts ran when I need it ran.
+
+Cant seem to figure this out.",question,
+"I've been a heavy Notion user for a while and kept running into the same friction: you set up a beautiful dashboard template with habits, tasks, calendar, notes, but these elements still feel like filling an excel sheet.
+So I built BentoBoard, a macOS/Windows desktop app that gives you everything you'd normally set up in a Notion dashboard template, but as widgets that can interact with one another and feel more native. You don’t lose anything because you can use the Notion widget to take your databases into the view of the Dashboard. This is by no means a replacement of Notion but an extension to Notion Templates.
+
+What you get that maps to the usual template stuff:
+? Habit tracker
+? Task list
+? Kanban board
+? Daily notes
+? Pomodoro timer
+? Water intake tracker
+? Overall Productivity Score
+
+And on top of that:
+- Music control (Spotify & Apple Music)
+- Youtube inside the board itself for no distraction
+- Calendar with two-way sync
+- Creation of templates and a templates hub
+- Many more stuff
+
+Would love feedback from the community since you must share this liking of templates and I’ll be happy to answer some questions as well :) check it out for free at bentoboard.app",showcase,
+"When I upload a file, allow me to see the WHOLE FILE NAME.
+
+Don't force me to click into your stupid little cell to see it. Stop truncating it unnecessarily.
+
+I couldn't find your customer service fast enough so you're getting a blast on Reddit instead",complaint,
+wondering if anyone has a good template for tracking shifts/hours at work and then being able to multiply that by your hourly rate so i can see a projection of what i'd be set to earn that month? i have in the past used the app supershift but i'd like to put it in notion alongside my calendar,question,
+"Okay so I have ADHD and I've fully made peace with the fact that I am never, ever going to tag a note, sort anything into a folder, or remember what I called something three days later. Every ""second brain"" setup I've tried like Notion, Obsidian, all many AI plugins. But they quietly assumes I'm at least a little bit organized, and I am simply not that person.
+
+The other half of the problem is that my stuff is everywhere. A huge chunk of my actual thinking happens in random ChatGPT/Claude tabs, some in Cherry Studio, some is just text I highlighted in a browser and never saw again, some is in a note app. None of it talks to each other. So even on the rare occasion I do write something down, future-me can't find it because (a) it's in one of five places and (b) I've already forgotten the exact word I used to describe it.
+
+I do retrieval research for my degree, so eventually I got annoyed enough to go down a rabbit hole and try to fix the searching part itself. Long story short, the thing that finally clicked was kind of dumb in hindsight: I stopped trying to make the AI swallow a giant pile of my notes in one shot (expensive, and it just gets confused), and instead let it poke around on its own like, let it go ""hmm no, let me look near this other note, filter to last month, try a different word"" the way a person actually digs through their own memory. The difference was way bigger than I expected. It now finds things even when I describe them completely wrong, which for someone like me is basically the whole ballgame.
+
+So, is anyone else here just person with such zero structure? And if so, what do you actually do to find stuff months later? Genuinely trying to figure out if I'm a unique disaster or if this is a real category of PKM person.",question,
+"Hey guys,
+
+I've spent the last few weeks cleaning up my Notion setup. I wanted something that combined a CRM, project management, and daily notes without the usual clutter of huge setups.
+
+It's been helping me stay focused this week, so I decided to clean it up and share it.
+
+If anyone wants to check it out or grab a copy, I just put it up on Gumroad. Let me know what you think of the layout! I'll send you a link, just pm!",showcase,
+"Hi everyone!
+
+
+So I've been using notion for over a year now and it changed the way I work. I'm a music and art teacher in high school, I use notion for note taking, grade organizer, lesson planning and, more importantly, as a ""Class Board"" where students have access to a fixed link to a read-only page, where I list assignments and study material.
+
+
+Lately I've been suffering a lot with that last use case. I've been teaching Brazilian Art History and the need to display images and texts in a more free way had me running crazy with Notion.
+
+I still love to use it as my personal planning and grade tracking tool, but I'm in need of something more whiteboardish, free image placing and a web read-only link sharing option so my students can have free (and easy) access to it.
+
+
+I came across Milanote and Affine, liked them both, but I don't know if there are better options out there or if these too can show me some problems on the near future.
+
+
+Does anyone have any recommendations? Or have had a similar situation?
+
+
+-- Be nice, English is not my first language. Thanks.",question,
+"I've been looking at the Notion plans lately and realized the only thing I truly want are to AI features. Specially the AI notes. But they're all the way in the Business package... ( Do they think only business' want to take easy notes? That sounds great for students.. Im a student )
+
+It would be reasonable and in my budget to pay for the Plus plan... But 20$ just to use AI seems like not the smartest finical move for me..
+
+Do you guys have alternatives? Payed or Free ( prefer free though ) for the notes? Or any AI feature in notion?
+
+Thanks in advance!",question,
+"Literally there are like 50 reviews stating the same issues and still no fix, I'm having the same problem. First time user and this is my experience, how grand",complaint,
+"Hi everyone,
+
+I'm facing an issue with my database setup and would appreciate some help.
+
+My configuration works as follows: I have a main database, and from that database I create a filtered view for employees. In the original database, I use a permission setting called Page Access, where access is controlled through a People property. Any user assigned in the Responsible column should be able to view and edit the records related to them.
+
+However, I'm experiencing a problem with the database view. Although the original database is configured so that anyone listed in the corresponding People property can edit the page, some users are unable to make any changes. They can only view the database view, not edit it.
+
+The strange part is that this issue only affects specific users. Other users with the same setup can edit the records normally, while the affected users have view-only access.
+
+Has anyone encountered a similar issue or knows what could be causing this behavior?",question,
+"My notion is extremely unorganized and I wish to change that. I’m a template creator / seller and that makes it all the more difficult. Please share how you organize your templates!
+
+Also, please be nice. If this has been posted before, please point me in the right direction and I apologize for posting it again. Thanks!",question,
+"So, I want to add an  notion  class for my marketing students, but I feel that Notion may have too steep of a learning curve. There are also issues with backing up data. Would you rather learn on a real CRM or planner software something multi-purpose like Notion? I look through the post here I am not convinced lol
+
+",question,
+"I've been using Notion and google keep in parallel and for some time now I am not happy with either of them.
+Notion is not good for quick note taking. Everything is page based and this system gets very complicated and cluttered over time.
+
+Notion still doesn't have workspace wide search, which is critical for me.
+
+Google Keep is not good for longer texts and lacks formatting options.
+
+I don't care about databases.
+
+I need something inbetween notion and google keep.
+
+Has anybody found a good solution?",question,
+"okay so i was setting up my notion and i wanted a widget and i had a rlly cool idea.
+
+i saw a mail i got from this website blocs (a notion widget site) asking if i wanted any new widgets built. i sent them a full idea: ""what's on my plate?"". it's basically a visual plate that fills up with bubbles representing your mental load, no deadlines no calendars. + customizable with colours
+
+they built it overnight which was cool. then told me it's a pro feature. paywalled.
+
+i asked if there was any recognition given that the concept, name, and entire direction came from me. they said ""ideas are easy, execution is hard.""
+
+so i opened claude, described the same idea, got an HTML file, embedded it in notion, and it worked in literally 5 minutes. for free.
+
+dropping the file, comment if you want
+
+UPDATE!!!!
+I made a website with 6 of my widgets!
+all free. always. might add a pro tier later but the core stays free forever.
+
+shyftwidgets.wixsite.com/widgetsfornotion
+make sure to sign up for more perks!",showcase,
+"I noticed that everytime I try to switch the card previews in the gallery database layout to ""small"" instead it makes it the large preview??
+
+I assume this is bug lol but the weird thing is I experienced this like a year or two ago with a lot of my gallery databases but it stopped for a while and now its doing it again.
+
+I've tried to reload my notion, delete and remake the database etc... but EVERYTIME I try to make the card preview small, it makes it large lol!! I was wondering if yall know if this is bug and if it is where I could report it",question,
+"Hey everyone, I hope you're doing fine.
+
+I've ran into an issue; for some reason Notion doesn't use my calendars anymore. Looking at the settings only four calendars appear from two accounts.
+
+HOWEVER,
+
+In Notion calendar all 14 calendars appear.
+
+I tried removing the accounts and re-adding them, I even tried removing access on Google for Notion completely and allowing all calendars in again - to no avail.
+
+It did work as of yesterday and I did not change anything.
+
+Anyone else having this issue?",question,
+"Hi everyone,
+
+Like many of you, I love Notion's interface, but the thought of having all knowledge, documentation, and databases sitting entirely on cloud only always gave me a bit of anxiety. What if the server goes down? What if I'm offline?
+
+A friend of mine had the same concern, so as a solo developer, I built a lightweight, no-nonsense tool for him. It does exactly two things, and it does them locally:
+
+One-click backup: Downloads Notion workspace data straight to your local machine. I am implementing incremental backup support right now so that even a big knowledge asset can be snapshot-updated easily.
+
+Local Viewer: Browse pages and databases completely offline with a clean UI. I expect it to provide the same interactive feel as Notion does.
+
+No fancy features, no AI, no bloated dashboards, and no third-party SaaS databases. Just reliable backups and read-only local browsing so far.
+
+I’m thinking about whether this is a common issue and would like to hear from the community. I may transform it into a public tool if needed.
+
+Thank you!",showcase,
+"I purchased a template, hoping to learn from it and use it in my day to day as I look to build my own.
+
+
+I opened up the original, duplicated it, and started to explore the 'beginner' version.
+
+When I went to explore one of the pages, it said ""importing"" and is doing the typical ""hang on, we're loading"" symbol.
+
+
+How long should this process take? It's been 20+ minutes so far.
+
+
+Thanks in advance",question,
+"I've been using Notion for a while and keep running into the same problem. I start with a clean setup, add a few databases, and within a few weeks it turns into this sprawling mess where I can never find anything quickly. I've tried keeping work and personal stuff on completely separate pages, but then I end up with duplicate systems and feel like I'm maintaining two entirely different workspaces. I recently tried building one central home dashboard that links out to everything, but the navigation gets clunky fast, especially on mobile. What I'm curious about is how other people actually draw the line between personal and work content. Do you keep them in the same workspace or separate workspaces entirely? Do you use a single master database filtered by tags, or do you prefer purposebuilt databases for each area of your life? I don't think there's a universally right answer here, but I'd love to hear what has actually stuck for people long term rather than just what looked good at setup. Specifically interested in how you handle the overlap: tasks that are kind of both personal and work related, or notes that touch multiple areas.
+
+Would really appreciate hearing what structure you've landed on and what made you finally stick with it.",question,
+"I wanted to experiment with turning Notion into something more than a place to store tasks and notes.
+
+Instead of just tracking what I did, I built a system around progress:
+
+• Actions ? XP
+• XP ? Levels
+• Consistency ? Streaks
+• Areas of life ? Skills & Stats
+• Progress ? Long-term growth
+After 100+ days of daily use, here’s where it’s at:
+
+• Level 37
+• 20,637 XP earned
+• 109-day meditation streak
+
+(Screenshot is my actual dashboard after 100+ days.)
+
+The interesting part wasn’t just adding game mechanics.
+
+It was changing the way I viewed progress.
+
+A study session wasn’t just a task completed.
+A workout wasn’t just a habit checked off.
+
+They became measurable progress toward bigger goals.
+
+Still improving the system, but this is the first Notion setup I’ve consistently returned to for months.
+
+Curious if anyone else has experimented with turning Notion into something beyond task management. What systems have you built?",showcase,
+"I've been using Notion for about eight months and keep running into the same problem. I start with a clean, organized database, add a few properties, set up some views, and feel good about it. Then a few weeks later I come back and it's completely overwhelming. Too many properties, views I never use, tags that lost their meaning, entries that don't really belong there anymore.
+
+I've tried starting over a few times but the same thing always happens. I think the core issue is that I keep adding properties reactively whenever I have a new need instead of thinking through the structure first.
+
+I'm curious how people who have been using Notion longterm handle database maintenance. Do you do regular audits? Do you follow a specific structure from the start that actually scales? Do you limit yourself to a certain number of properties or views?
+
+Also wondering if there's a difference in how people approach databases for personal use versus work or team use, since team databases probably have their own challenges around consistency.
+
+Would love to hear what actually works in practice, because most of the advice online assumes you have unlimited time to plan everything perfectly before you start.",question,
+"Will try to keep this as short as possible because I could rant about this for hours.
+
+I’ve been a GoodNotes user for years but have zero loyalty to them because of their endless glitches, slow loading and constant lagging, and lack of basic features (tables!!!!!!). The only reason I have stayed as long as I have is because I have so many diagrams hand drawn in GN and I’ve purchased anatomy stickers in the marketplace (copy and paste but fully editable and incredible) which could not be pried out of my cold dead hands lol. However, if another app gave me functional tables + handwriting + was compatible with my purchased stickers…….. ??
+
+I’ve recently started using Notion which is a godsend to my little ADHD stressed constantly-overwhelmed brain. It has FINALLY resolved my decade-long need to be able to organise my notes and so I can seamlessly link topics to each other and filter by properties (like exam paper, topic, module, anatomical area, etc - saves me duplicating everything a thousand times). I’m honestly just annoyed I didn’t stick with this app years ago when I was looking for a GN alternative because even though it doesn’t replace GN, it’s fixed a ginormous frustration I’ve dealt with for years lol.
+
+The issue is… neither app gives me everything I need.
+
+I 100% need my diagrams and a hand drawn element to my notes. I need to be able to zoom in, highlight things as I’m revising, scribble on pages etc. GN gives me that brilliantly but Notion doesn’t.
+
+But I also need the organisation and formatting from Notion, and tables that actually work (or just exist, the bar is so low) is essential - Notion doesn’t that beautifully whereas GN does Not.
+
+Right now the only workaround I can think of is doing both:
+
+Diagrams and drawings in Goodnotes ? add them to Notion
+
+Type all the text/tables/etc in Notion ? export pages to GN and add my diagrams there
+
+Option 1 means I have static diagrams in Notion. Everything is clean and organised, easy to refer to when needing a quick reminder, but no actual annotations. Acts kind of like a textbook.
+
+Option 2 means I have the neat text, tables, and formatting in GN, can add my diagrams on top and scribble all over the pages as I’m revising, BUT at the cost of being able to rearrange things, edit text, etc.
+
+I suspect this is my only way to have the best of both apps but before I just bite the bullet and accept this massive inconvenient undertaking I thought I’d see if anyone else has any suggestions? I’m open to ditching GN altogether if I can transfer all my diagrams and still have them be editable. I’m open to ‘leaving’ Notion if another app answers my organisation & formatting problem (plus the handwriting).
+
+TLDR; is there any way to use both the handwriting features of Goodnotes + the organisation & formatting features of Notion together? I’m open to incorporating additional apps or jumping ship altogether if something else fixes this issue.
+
+Thanks!",question,
+"I recently got a job offer at a small business and the owners seem to use notion a lot, to the point where they want me to fill out a notion form for onboarding. The form asks me to input my social security number and upload files to the form with similarly sensitive information.
+
+Is this safe? Would it be better to email the files to them or give them the info in person?",question,
+"I have a database for my CDs (essential for me not buying the same CD twice (I’ve done it)) and thought it would be nice to have a pie chart showing my genres.
+
+Problem is I can only figure out how to show genre percentage by album rather than track- which means a single can throw the numbers quite a lot. Any ideas?
+
+Each page is an album, and each album has a property with the number of tracks.
+I really don’t wanna have another database for each song ??",question,
+"What's everyone's favourite Notion template creator? Or do you prefer to design your own? I have recently started using Notion and love the amount of customization that can be achieved!
+
+",question,
+"The goal - a list of items in their locations. Living between mine and my partners house, I don’t know what I left where.
+
+box 1; box 2 - NFC tagged; item 1, item 2 NFC tagged.
+
+I would like to build an inventory for all my storage where I tap the box, then the item and it registers location of the item.
+
+Items would be fixed in Notion list, location would be the one that updates or whatever is easier to achieve.
+
+Inputing the list manually at first, writing that link on the NFC tag no problem.
+
+But what to do next?! Got lost in iOS shortcuts ??",question,
+"Hi all!
+
+If you're like me, you totally love having a customized, aesthetic Notion page. You also like to have more features bc Notion's vanilla version is quite ... lacking. I want to share some ""hacks"" I use to get a totally customized build. I put a screen share of one of my Notion pages as an example but I also have a few more I've posted here as well. No promo this is all stuff you can do for free. 
+
+?? As a disclaimer, 99% of this stuff requires coding. Am I a coder? No. I just use Claude or Chatgpt to write the code for me. I explain my ideas in pure human speech. If you don't like AI, then you can also do this by learning to code.  
+
+?? As a second disclaimer, I only ever use the Notion web app (not mobile or desktop) so these changes are on a browser, local level. I am one person so idc.
+
+1st Way: Custom CSS
+
+Now I use custom CSS when I want to change colors, fonts, layout, and visuals. For example, I hate that little circle Notion has for the AI chat. So in CSS im able to remove that. I wanted to have a pixel theme for my page so in CSS I'm able to change the font to a pixel one that I would like. The options are endless. 
+
+To do this, I install a browser extension for custom CSS, Stylus or Stylebot will do.
+I screenshot a feature in Notion (for example the AI Circle) and tell Chatgpt ""this is ugly, write me some CSS to get rid of it. If you are coding yourself, then just ... code it yourself. If Chat gets stuck, I go to the inspect panel (right click, inspect is at bottom), hover over the god forsaken element, then copy and paste the element's code into Chatgpt to help it. Then pasta the CSS Chat gives you into your CSS extension and boom! You'll see your changes straightaway in Notion. You might have to go back and forth a bit with chat if it doesn't work. Notion likes to give their elements weird names and classifiers. 
+
+This will get you 90% of anywhere you wanna go. Don't be afraid to really do some crazy stuff. Chances are ... you can. For example, I wanted my gallery cards to actually be game cartridges so i asked and actually got something fully functional! (example shown). I scrapped the idea but every time I added a new gallery page, a. gameboy cartridge came up. Super cool. 
+
+2nd Way: HTML WIDGETS
+
+You don't only need to use the widgets that are available widely in places such as Indify. You can actually create your own quite simply the way that I do. This is by coming up with the idea that I wanted for example I wanted a skill tree so that every time I learned a new concept, my skill tree grew. There was also another widget that I wanted, which was like a journal widget scratchpad thing. Another to play music (full songs). The possibilities are endless.
+
+I create this in a similar way that I created the other stuff which is come up with the idea and then have an AI write the actual hard code for you. The only difference is rather than using CSS we're gonna use HTML. 
+
+Figure out what you want in Notion - like me, it was a quick notepad
+
+Figure out how you want to build it - if you know how to code, great! If not, use Claude or Chatgpt and tell it your idea. 
+
+Download the code file they give you as HTML.
+
+Upload this file to Netflify Drop. It's totally free and it will give you a custom link to your new widget.
+
+Use this link in Notion's /embed property. Boom! Your widget is now usable within Notion. This works in all forms of Notion.
+
+I've been loving this because it brings functionality to Notion that would've never been there before. I also like it because you definitely can access this widget in the Web App app or mobile app as well!
+
+-- 
+
+The combination of CSS and HTML will get you 99% of the way there. But if you are incredibly extra like myself, then you might want to also add the third way. Note that this is unnecessary for a majority of people..... 
+
+.....except you.
+
+3rd Way: Javascript
+
+JavaScript is really for when you want some decorative elements so for example I wanted floating embers to be in the background of my notion page. And I also wanted little game sounds to happen when I hover over gallery cards to simulate choosing an item in a game. 
+
+As you probably guessed by now, the process is incredibly similar to CSS. The only difference is you can use a JavaScript extension in your browser for example, Tamper Monkey.
+
+The process would be describe your idea in the AI and then paste the code that it gives you into your JavaScript extension. I do use this one sparingly because I have had it crash my Notion page before lol. But it just gives me that extra satisfying feeling to whatever world that I'm building inside of notion.
+
+?? I wanted to make this guide because I was searching everywhere for something like this and it's just nice to have a unified guide that past me could've looked to. So if this helps anyone to just have a cuter and more functional Notion than I am happy. ??",showcase,
+"Why Notion Calendar still doesn't support Natural Language in 2026?
+
+I'm relying solely on Notion Calendar since it came up.
+
+But the most frustrating issue I face is when i click on a day (I work in Month by default) it adds an *All Day* event.
+
+So when I add ""Call with Client X at 9:00"" it adds an ""All Day"" event with this name instead of setting it to 9:00 with the default meeting length.
+
+Virtually every other tool supports it, why Notion Calendar stays behind? Or is there a buried setting I'm not seeing?",complaint,"HARD CASE: complaint vs question. Phrased as a ""why"" question but expresses clear frustration about a missing feature. Labeled complaint (sentiment test: frustration wins over grammatical form)."
+"Hey, I'm about 10 days into Notion and still getting my head around it. I have used Goodnotes for revision in the past and had a love-hate relationship with it. When it works, the results are amazing. Typed notes, handwritten diagrams, pretty layouts. But it's Goodnotes, so it rarely works.
+
+I'm currently trying to work out how to organise my revision using both systems. Like typing in Notion for the clean layout and then uploading drawings and embedding them inline so I still have the handwritten diagrams. Or seeing if there are any apps/connectors that let me embed drawings directly inline??? Not sure what to do yet (so side note: if anyone has any suggestions or examples of this working, I'm all ears!!)
+
+However! The main question is what the hell are pages??? I used Claude to condense a 180 page syllabus document into a revision progress tracker thing. It made a ginormous database which obviously comes with those pages that you can open up. I know Notion isn't technically a revision notes app, but if I wanted to type my written notes, would I use those pages that pop out of the database? I don't wanna spend 6 months typing notes and then find out I've done the entirely wrong thign lol
+
+What's the difference between those database pages and /pages??
+
+Tldr; I'm a Notion newbie and don't know what those database pages are meant to be used for. Do people write permanent notes in them? When would I use database pages vs /pages???",question,
+"Hello,I'm new here (but not new using Notion which I love).I'm curious,do habit trackers actually help you? How do you use yours? I have my whole Notion template that I love and helps me alot,but this never did.
+
+I have tried many times to use one,but it's just not for me,I forget it,althought I open my Notion every day,and it makes me even feel anxious.",question,
+"Building an internal deal tracking tool for a small investment team (5 people). The backend is pretty well figured out: documents come in from cloud storage, get chunked and embedded into a vector DB (Supabase), an LLM populates structured fields from that context, and Granola meeting notes come in via API. n8n orchestrates all of it.
+
+The part I'm less sure about is the interface. What I need is pretty simple: one page per deal with structured sections (team, market, traction, etc.), AI-populated fields that show their source, a document list, and a space for manual partner notes that never get overwritten. Plus a basic pipeline view to see all deals by stage.
+
+I was going to use Notion with Claude's MCP writing findings directly into deal pages. The team already uses it, no new tool to learn, and the official MCP is more stable than third-party connectors. My hesitation is that it still depends on Notion's API not breaking things, and this won't have anyone actively maintaining it after I hand it off.
+
+The alternative is a simple custom web app (Next.js, Vercel, Supabase as the backend) where I control everything. Cleaner long term but puts the maintenance on non-engineers if something breaks.
+
+Has anyone built something similar? Is Notion actually reliable enough for this, or is there a better off-the-shelf option I'm not thinking of? Open to anything.",question,
+"I'm trying to open Notion on my phone like I've always been able to do, but while I was updating a page I had just made, it suddenly stopped loading pages for me, and now it won't load any and just says anytime I open the app ""Connect to the internet to get started"" at the bottom, even while I am definitely connected to the Internet. I'm using said Internet and device right now as I type this. I have no trouble connecting to any other app on my device. Anyone else get this error and know how to fix it?",question,
+"I just updated notion today (it's been a while) and now my JIRA connector to my work cloud based atlassian workspace doesn't work anymore. I only use it to see status on my ticket previews. I deleted my account thinking the API token expired, and when I tried to reconnect it said I need to upgrade to Notion Business. I haven't seen an announcement anywhere. Is this new?",question,
+"I see so many people complaining about how they spend more time adjusting and organising their Notion than using it. I can’t be the only one who finds utter joy in that ?? I’m always looking for new things to track and log!
+
+I’m hoping for a thread where people tell me anything they’ve added in for pure fun or just so they can constantly adjust and add to it?
+
+What’s your favourite part of your notion? Give me ideas to add to mine!",question,
+"Anyone experiencing the same? Notio AI chat getting slower when you keep talking to it for a while, after a point of time it is almost impossible to interact. Is there anyfix to that?",question,
+"Hello everybody. I'm writing this post because I'm still struggling to accept what happened to me in the last two days.
+
+I had this page in my workspace where I kept all the vocabulary I learned by reading books. My dream job is to be a proofreader, so this is how I planned to store as much words as possible. In that page, that I used since years, there were hundreds and hundreds of words.
+
+Two days ago I opened this page and I found all gone. Disappeared. The database with all the words was completely empty. And I couldn't recover anything from that page's version history.
+
+Immediately contacted Notion Support (not before praying Notion AI to give me the email because I wanted tell my problem to humans and no, I don't want you to write the email for me, I can write it by myself). Obviously got an immediate answer by AI that was useless. Had to wait almost two days for a human answer, that actually asked me to provide info that I already provided in the previous mail. This person apologized, but then told me something terrible.
+
+Apparently, Notion Support could not recover what was lost because the words were pages in a database and, when you delete those, they end up in the trash, where they stay for 30 days before being deleted forever. So version history couldn't help.
+
+Now, you can understand that I surely did not delete those pages, they were so much important to me. Not even by mistake, because I could have deleted the whole table or page in such way, not surely selecting all the words and then deleting. Nobody else has or has had access to my workspace. Having read various stories about pages disappearing, I'm almost not surprised at all.
+
+I'm so angry. I can't accept that years of my hard work is gone. And now I'm blaming myself, because I left it all there, online, and didn't switch to a better alternative like Obsidian before this happened.
+
+Sorry for the rant, guys. Have a nice day everyone, and hope you won't ever experience such an episode.
+
+(Oh and sorry for any mistake! English is not my L1)",complaint,
+"Notion has conducted an impressive parade of shiny new features. They will be abandoned in 3 years just like the 3 years ago features are abandoned now.
+Defunct / abandoned features list:
+
+- database page templates
+
+- page buttons
+
+- database buttons
+
+- automations
+
+- Notion for desktop (the entire app)
+
+- database views: the ui for creating and maintaining them is dismal / it is impossible to scale. This is intentional to force the use of AI features to create the views
+
+- page content: the ability to reference it or automate it is nonexistent
+
+- synced blocks
+
+- backlinks
+
+- keyboard shortcuts
+
+- performance / the ability to open more than two pages at a time without needing 5 gigs of ram
+
+- user interface (all of it)
+
+Hey ai though",complaint,
+"I've been an avid Notion user for 2 years. We work in event management and often have to print docs though and this is our main pain with Notion. In fact, I'm even thinking about moving back to google sheet because of this pain point. I've tried everything, Notion Printing extension, Sync 2 sheet, etc.
+
+First I can't see why I should have to pay a single cent to print anything, it's like, the most basic function.
+
+Second, setting up sync2 sheet JUST to print seems overkill. Might as well transfer everything to Google sheet.",complaint,
+"I started using notion about a year ago. I use it mostly for work on a windows PC and on my iPad.
+For the last one month Notion has been a real pain to work with. I paid for the notion ai subscription once and since then the application windows has just been crashing or failing to load my databases. Even today, when I wanted to check some important notes Notion refuses to even open. This is by far the worse experience I have had with a note taking app. I spent quite a lot of time setting up my workflow on notion all in vain simple because developers now care about making money using various worthless subscription services than actually improving the user experience.
+
+I have attached the notion app in this message as well. It’s impossible to get it working.
+
+Thanks for shit overpaid developers.",complaint,
+"There's a million posts about how people wish they could turn off the ai features. Just a little switch in the settings that you can flick off.
+
+You don't even have to remove any features just give people the option to turn them off
+
+I can't even count how many times this has been requested. I don't want a blinking face in the middle of the screen. I don't to be prompted about it every time I type a new line. I don't want it to type for me because I accidentally hit the spacebar.",complaint,
+"I don't know - I've been finding Notion extremely slow over the last couple of months, if not years. There used to be a time when Notion was my go-to app - no brainer, favorite app. Over time they added an incredible library of features, and a slew of AI features at that recently. However, I feel like they've not focused on optimizing the existing user experience within the app. My primary concern is just with the loading speeds - launching the app, search, getting a page opened - everything is more than a few seconds, and it's just making me lose interest on the app.
+
+Anyone else facing the same, or does this seem like a ""me"" problem?",complaint,
+"I just wish the UI stopped changing every once in a while.
+
+New buttons and changes keep distracting me. I open Notion to solve some quick task or do my writing, instead I spend some while on searching how to do some regular thing, figuring out what's happened, what all these buttons do and why do I ""need"" it, forgetting what I opened Notion for in the first place.
+
+Text formatting panel changed completely, basically ruining my workflow of working with text. Let me elaborate: My flow includes working with texts with Chinese characters, using comments for notes, and having pages opened side by side. I zoom in pages for easier reading. Now the text panel overlaps the text whenever I select any text, plus it's... just... glitchy. This has put a real delay on the text I've been reading and my learning progress, and honestly I'm quite sad about it.
+
+A big reason I've (I had...) been enjoying Notion is aesthetic and customization. But when the appearance of small things on my pages just change and I have no control over it, it's such a bummer. Call me a weirdo, but I really hate it.
+
+This post is probably just a rant because the product I used to love got so bloated and it keeps pushing AI into my face, and it's just not the same. And so here I am, got really used to using Notion, and now having many of my routines and habits... well, forcibly changed.",complaint,
+"It seems like almost every post on this sub is either a variation of ""I made a template/service"" or ""How do I get AI to do my work for me""?
+
+Is this what Notion has become now? People trying to get paid for another producitivty template and having AI truly become your second brain? I've been on the fence about switching to Obsidian but if this sub is any indication on where the app is going and their core userbase, this app is cooked.",complaint,
+"I don’t know what Notion is doing, but they managed to update the iPad Notion app that is completely unworkable. As soon as I write down something, the screen jumps and jitters because of the new lay out (‘new’ and ‘menu / options bar’ on different locations?). I literally can’t write stuff anymore.
+
+I tried switching to Anytype, but because everything in Notion is there for me, I didn’t want to invest time to import and recreate all my stuff. But now I have to. It will cost me double subscription money, but I’ll take it.
+
+Bye Notion, you are a mess.
+
+Update: delete the app, hard reset your device and re-install works. Thanks to… AI support.",complaint,
+"Hi Notion team,
+
+First off, I want to say I love how far Notion has come, especially in blending notes and tasks. One area I think could unlock even more productivity is a faster task entry flow—something akin to how Todoist allows quick-add with minimal clicks or taps.
+
+Imagine being able to add a task inline or in rapid succession, reducing friction so users can capture thoughts on the fly. This kind of enhancement would make Notion even more of a powerhouse for task management.
+
+Thanks for always listening to user feedback!",complaint,
+"another BUG YET AGAIN!!
+
+since when did page mentions magically ‘disappear’ in the chat window on the iOS app in Notion?
+
+now I can’t even reliably use my AI skills
+
+it happens in
+
+- the Notion iOS app
+
+- the Notion AI TestFlight app",complaint,
+"I took our little buddy Notion AI on a shopping trip yesterday and I ended up on 16% battery by the time I was walking home. It’s crazy because my iPhone is very battery efficient but this app was making my phone feel like a hot cake in my hand.
+
+Specifically the AI features. I know the typical answer is that it’s an intensive application but if everything is being sent to cloud and processed on their servers, then why does this app take up so much battery? I would’ve thought that it should be optimise a lot more than it currently is.",complaint,
+"I shouldn't have to continuously minimize this section when I enter pages. If I click minimize, it should stay minimized.
+
+",complaint,
+"I am actually blown away about how bad Notion's import / export is. Basically if you have a lot of data and ever have to export it out and import it back in, this is your warning that the text may be preserved but ALL of your structures, design, views, associations, setups etc... etc... will be lost.
+
+I am actually shocked that something that has been around as long as Notion is this terrible.
+
+I think it's a pretty baseline expectation that if I export from a program, if I re-import it back in, it should be pretty damn close to what I exported. Not the case at all with Notion.
+
+I get it. This isn't something that happens often, but when it is needed, it's pretty damn critical to get it right. Basically Notion just re-imports things as a bunch of raw text files. So there is pretty much zero benefit in being in Notion and doing an export other than technically your data is preserved.
+
+I'm glad I was only 3 months in when this happened to me. But I'm definitely rethinking this after convincing my (very large) employer to get it on our approved list. Even using the Notion AI to try and reconstruct it was a sad state of affairs.
+
+We were trending toward using Notion as our SSOT for knowledge, strategy, planning and documentation. Something we could point company AI toward as a resource. There is no way I can trust this now. Holy shit. What a miss.",complaint,
+"After the latest update, Notion has become super slow and laggy - it's nearly unusable. Wondering if anybody else is experiencing this.
+
+",complaint,
+"I have been a loyal Notion user for over 7 years, and I've advertised it multiple times, converting multiple people. Years ago, a friend offered me a Free Premium account, which I've had since. This was obviously very generous of them, and I've been an avid Notion advocate & user.
+
+I recently upgraded to Business to make use of the AI credits and to have it help me navigate through a massive page of notes. I no longer needed it, so I attempted to downgrade to my free premium account. I contacted customer service to do this, since I couldn't reiterate it on my own. I had gone through this process before (the last time I tried Business), and Notion quickly reinstated it with no issues.
+
+Unfortunately, this time, they are refusing to reinstate it because the free premium legacy plan has been ""discontinued."" But had I never upgraded to the Business Plan in the first place, I would still have my Free Premium account. This feels completely unacceptable to me, as I'm being penalized for trying out a new product! They're refusing to budge.
+
+I'm fairly surprised at this level of incompetent customer service. I would have never upgraded if I had known it would result in me losing my free premium account (which has saved me hundreds over the years). They are not even offering any sort of discount or refund for the troubles, and I had no notice that they were phasing out the legacy plan. (I also need the Premium tools, so I cannot just have a free account; I use it a lot for collaborations.)
+
+Obviously, I was very lucky to have a free premium account for so long. But the circumstances under which it's being taken away seem completely unfair and arbitrary.",complaint,
+"Right now, if you collapse a page in the sidebar, there's no way to tell at a glance whether it contains sub-pages or not. The expand arrow only appears on hover, and even then you have to already know to look for it.
+
+A small passive indicator, like a dot, a faint arrow, or a subtle icon, shown on any collapsed page that has children would make navigation so much smoother. You wouldn't have to click into a page just to find out whether sub-pages exist.
+
+This seems like a small UI change with a big quality-of-life impact, especially for anyone managing a deep page hierarchy.
+
+Has anyone else wanted this? Would love to see it upvoted so Notion notices it.",complaint,
+"I can’t stand this AI generated posts about creating “that template to help me with AdHD” or other illnesses, always dodgy text that ends with a question… (how do you have it? How do you fight adhd?…)
+Mods do something about it and you creators , none wants your sh*t template, you came 3/4 years late, selling a some random template won’t make you rich.",complaint,
+"Look, I love notion, I REALLY do, but when their mobile app is so buggy that I can't COPY MY WRITTEN WORK EVEN THOUGH EVERYTHING WAS WORKING FINE A FEW SECONDS AGO, that's when I go a little nuts. WHY AM I PAYING ALL THIS MONEY IF YOU CAN'T HAVE A FUNCTIONING MOBILE APP???
+
+",complaint,
+"I often record myself in increments of 4-6 minutes when voicing my feedback on student projects. Then using a template, I have the AI put my words to that template. However, more times than not, the thing records me, and then gives the ol' ""something went wrong"" and the recording is wasted.
+
+The first 1-2 work but then after that you can forget it. I'm happy to pivot and use other programs and totally ignore Notion's, but it's such a waste of a cool feature. If voicing our prompts to the AI just crashes and the recording is wasted, what's the point?",complaint,
+"i only have 200+ rows and 10 columns, yet the delay of each action is so slow to the point i was frustated that i am going back to spreadsheet just to input or change some data.
+
+its been years and this issue still not yet resolved, please fix this issue notion!",complaint,
+"It’s unbelievable, I lost my Notion authenticator, and at the same time I don’t remember the backup code (nor do I have it saved anywhere). I emailed support two days ago and still nothing...
+
+",complaint,
+Notion Custom Agents need to calm down with the credit spending. We cant pay $200/month for this as personal users... will have to opt out on May 3rd.,complaint,
+"Just wanted to put this out there. The new ai search bar is the most anti-user UX/UI decision i've ever seen from notion.
+
+I get they're pushing AI all over the platform but this specific change broke a really strong habit for me and a month later, it's still uncomfortable to go into the app.
+
+Anyone else?",complaint,
+"They picked comic sans.
+
+I’ve been dying for a new font choice… for years. And comic sans is what they give us?!
+
+Sigh… back to Mono everything.
+
+I do appreciate and love all the recent updates, but this one made me a little irritable, lol.",complaint,
+"I'm not looking for a workaround, I just need to vent about how frustrating Notion's sorting logic still is.
+
+In the screenshot, I’m grouping by a Relation property. Since the source is the 'Name' (title) of another database, I can't just 'convert it to a number' without breaking my entire workspace structure. Because Notion treats Relations strictly as strings, we get this mess: 01, 02... 10, 100, 11.
+
+It's 2026 and we still don't have 'natural sort' (where the system recognizes that 100 is larger than 11 even in a text field). Adding leading zeros (001, 002) is a clunky fix for a problem that shouldn't exist in a modern productivity tool. We really need an option to 'Sort as Number' within the Grouping settings, regardless of the property type.
+
+Does this drive anyone else crazy?",complaint,
+"whats up with notion rn? my 3 year old account seems wiped??? it seemed fine last night. is anyone experiencing this issue as of 2026? found some people experiencing it as far back as 4 years ago. posts seem a bit staggered with no solution or update coming from it. has anyone managed to find a fix? i’m kinda screwed with these files that were erased. my account is like fresh and new. its like someone reset it. does notion have a customer support number?
+
+",complaint,"HARD CASE: complaint vs question. Asks if others share the issue, but dominant emotion is distress about a bug/data loss. Labeled complaint."
+"So I'm on the Business plan. Been setting up some agents — weekly task reminders, summaries, that kind of thing. Nothing fancy but it was actually useful.
+
+Now apparently from May 4th, all of that needs ""credits."" $10 per 1000 credits. Not part of your existing subscription. Extra.
+
+I get that compute costs money. Sure. But bro I'm already paying for Business plan and this felt like a platform feature, not a token system. The way agents were pushed in demos and the UI — it felt core, not like a metered add-on you'd have to top up later.
+
+45-90 runs per $10 depending on how heavy your agent is. For casual use it's probably not a lot of money. But the principle of it is annoying.
+
+Anyone else feel like they got a little played or is it just me?",complaint,
+"I feel like anytime i go to notions page on x in hopes to see a new useful feature or update it’s always something about AI. I’m not against it but it’s been months and i feel like the updates we ask for are kinda the last thing considered. features like the tab block are things i personally love seeing implemented. maybe it’s because im only using the base level of notion the AI implementations aren’t useful to me. It would be so nice to see the ipad app get some love.
+
+",complaint,
+"My job uses Notion for some minor things, but we are only on the plus plan. We don't need AI and with how many people we want in the space as full users, it doesn't make sense financially to upgrade to the business tier at this point. I've built out dashboards for usage many times and I was really excited by the dashboard view...but it's locked on the business tier. Why?? I get maybe keeping it from free accounts in SOME respect since a lot of those dashboards benefit from the graph access that heavier data users would use and graphs are available on the plus plan.....but it feels like such a weird thing to keep the dashboards behind a second hurdle. it's not a proper incentive, unlike the AI tools....just lame.
+
+",complaint,
+"Apparently it's the norm now, that every stupid app needs to open full screen when you start your pc, but my favorite gotta be those apps, that are so badly made, they dont even load any content and your screen is just blocked by a gray wall, like with Notion.
+
+Before you keep adding new features nobody asked for, please fix the basic functionality. I would really love to see the day, when notion just opens reliably, without having to restart the app 3 times and wait 5mins for all the content to be loaded, that should have been cached in the first place.
+
+The android app is even worse.",complaint,
+"I was using and loving the AI Autofill option on database properties, it was amazing - I use them for summaries and extraction of specific details from pages. Until today.
+
+I was trying to set it up for a client so they could see a simple summary of each entry in their Applications database, and that's when I found out: the simple, free AI Autofill is gone. It's now a Custom Agent that you have to build, and eventually pay for with credits SOON.
+
+I have now +20 properties with AI autofill in my account, I guess this would cost a fortune if I keep them running in the background after May - and I'm glad I noticed!!
+
+Why would a simple AI summary or custom property prompt need to become a full Custom Agent with paid credits? That feels like a massive step backwards for such a lightweight use case.
+
+Now I'm worried the same treatment is coming for AI Blocks.
+
+Has anyone else noticed? Is there a workaround I'm missing?
+
+Look at the screenshots.
+
+First picture is what we had before. Second is what we have now !!",complaint,
+"I DO NOT WANT TO BUY YOUR TEMPLATE.
+
+Even when I was just a beginner I didn't even use a template to start off so why would I do that now when I can build it myself.
+
+I only look at templates so that I can steal ideas for my own notion but there's so many things I've seen on templates that I can't figure out how they did something and I wish spaces like this subreddit and YouTube was more about showing people how to do certain things so they can make it themselves instead of trying to promote a template and then being secretive about what formulas they used.
+
+Im honestly so tired of it. I thought this subreddit would be different than YouTube but its not and its so annoying because there is literally spaces for ppl that just want to download a template and be done. And also its so oversaturated, every template looks identical.
+
+I hope I'm not the only one that feels this way lol",complaint,
+"Tabs block is cool but… …why did they make it just a block and not part of a page layout?
+
+As a block it creates this wrapper around content that makes any databases you paste into more annoying to work with
+
+The existing “Tabbed” layout is nicer because it sets a full page level tab structure - but… it only works to expose database content for that page rather than free content, and every page in that database pretty much has to have the same tabs, creating a lot of clutter if you don’t always need the same tabs for every page.
+
+I had so much hope for these tabs but they’re not quite there for me!",complaint,
+"Today I was notified that the space between lines was increased, and it was.
+
+This is to tell Notion devs (if they ever read this sub) that such a change was not really warranted, and now it makes page contents a little more inconsistent because subpages and page links are not affected by the new spacing.
+
+Also, toggles now seem much heavier on opening and the first line is not spaced the same way as the rest.
+
+These are all minor things, sure, but why not taking them into account?
+
+Also, as a user I would need just the opposite of more space or larger things: I would like an option to choose/customize both the text size and justification, to a degree (yes, I know of the ""small text / full width"" page options, but they aren't enough).
+
+Please understand that in mobile it's very annoying if not sometimes almost impossible to work with content (think of databases), just because of how large things are. And you're making them larger?
+
+Productivity often comes from viewing things at a glance.
+
+This is another instance of those changes that I think developers make on a ""leap of faith"" and not because they are really power users of their app.
+
+Related, and another ""classic frustration"" of mine: why do page and subpage titles get truncated at all? Why aren't they shown in their entirety like page mentions? This makes it so difficult to work with the sidebar page hierachy (among other things). And almost impossible on mobile (again).
+
+In short, I appreciate the care to make such small QOL changes, but this is not the right direction imho.
+
+(P.S. I added a ""Venting"" flair only because a ""Feedback"" one wasn't there)",complaint,
+"I love Notion. I’ve built entire systems in it — projects, finance trackers, databases, documentation. It’s one of the most powerful tools out there.
+
+But I genuinely don’t understand why the mobile experience is still so bad.
+
+Databases are hard to navigate, things feel slow and clunky, and even simple actions like adding tasks or checking projects feel wonky.
+
+If you compare it to apps like Things, the difference is huge. In Things everything feels instant and smooth. In Notion it often feels like you’re fighting the UI.
+
+What confuses me is that Notion is now a multi-billion dollar company.
+
+So what’s the reason?
+
+•	Do most people only use it on desktop?
+
+•	Is all the focus going into AI now?
+
+•	Is mobile just too difficult with their current architecture?
+Right now the experience feels like:
+
+Desktop ? amazing
+
+Mobile ? “I’ll do it later on my computer”
+
+Am I the only one feeling this?
+
+We need a CHANGE!",complaint,
+"I keep a no frills journal and personal wiki. I don't need it suggesting the AI menu when i hit the spacebar.
+
+",complaint,
+"Why do so many calendar apps exist when they barely do more than Google Calendar? I mean, are time analysis tools too much of an ask? Google has it natively for workspace accounts. Why am i not able to have a breakdown of time spent per color/category of event per day in Notion calendar? That seems like such an obvious feature to have. All these calendar apps including Notion Calendar feel like they're just pretty skins over the native calendar....",complaint,
+"Dear Notion, This spacing between blocks have increased. Sole purpose of using Notion is to organize things, and this extra space makes my page so unorganized, ugly and is very disturbing.
+
+Now I need to press Shift and Enter Together to reduce the space between blocks, but the space is too minimal.
+
+Earlier it was excellent and beautiful. Now it looks like bloated, floating blocks of words without any structure to my page.
+
+Take back the update.",complaint,
+"I’ve been using Notion for a couple of years. I am a student and I have ADHD, so basically it helps me a lot in organizing myself, taking notes, and AI in making summaries, diagrams and changing text to make it much more understandable. Also in brainstorming, flashcards, etc., since for me it is very difficult to do all this, every time I try to make a summary alone I ended up underlining almost everything because I did not know exactly what was not relevant. Also the meeting notes help me when I take online classes to take notes, and it’s wonderful. I am an adult and my ADHD was diagnosed very late, I was never “tauched” to live with it, so for me it is a relief to be able to count on tools like this.
+
+Last year I paid for the AI complement alone, until it was mandatory to take the Business plan. So from September 2025 I had to take the annual business plan. All this is to say that all the implementations that Notion is putting in are scaring me. The agents are great, I really like being able to connect with Mcp GitHub server to be able to see the repos, commits etc, since if not, it does not let you connect if you have it as a workspace, and from May they will start to cost credits. But every day I feel like they put something new in. I’m very scared as soon as the price will increase... they don’t stop leaving us crumbs of everything but they don’t say anything, and honestly I doubt very much that the price won’t go up, and a lot.",complaint,
+"I've used notion very actively for years now, even more so since the introduction of AI. one of my favourite things to do on it is work on my creative writing projects (just for myself as a hobby, not to ever become one of those AI authors bc I feel iffy about them myself) and notion ai was the perfect tool for it. no other ai came close quality-wise.
+
+but with the new update removing the quick options (write anything, continue writing, translate etc.) it has become unusable. I've already reached out to notion support & they informed me that I can use the /AI Block command now, but it doesn't even work??? it generates text based on my prompt, then the page whites out, and it starts over again, but always gets stuck at the same point, never finishing the prompt. I can't save the generated text either because it hasn't finished writing, so it's basically all pointless now.
+
+I genuinely don't understand why they would remove those options and introduce a shitty, dysfunctional AI Block. Has anyone else experienced problems with the new AI block feature?",complaint,
+"I use it daily (yes, I’m working late from bed, thanks for asking) and it’s soooo buggy and soooo dysfunctional.
+
+Are there any indications that they give af to make improvements? I love Notion so much and it makes me sad/infuriated.",complaint,
+"Short story-my credit card expired, just got a new one about a month ago. Didn't update Notion subscription (honestly, too many subscriptions to remember all of them to update), just did. Since they use STRIPE (honestly, Stripe is for mom and pop local shops, not a large company), it takes 1-5 days for STRIPE's payment system to update Notion. So, I can't use it until that updates.
+
+I would think/hope that a company like Notion would have a payment system that updates a bit quicker than 1-5 days, instead of using STRIPE (seriously, my wife runs a small local shop business, and STRIPE was in consideration for that along with Square and a few others). I mean really, 1-5 days for a payment to update to your system? Do better.",complaint,
+"I don't want my data to go to US-american servers. I absolutely don't trust the current system and I would love to stick to Notion BUT it's a major flaw, that my data (and the data of my collegues and associates) is NOT SAVE.
+
+Posting this here is probably not changing anything.
+But still - this sucks about Notion...
+Other services at least provide an option to only use european servers.",complaint,
+"I wake up and what do I see? This mess at my workplace. A new layout.
+
+Who asked you to do this??? What are you doing??? You just ruined six months of my work on the design in Notion.
+
+And you know what's even crazier? Did they fix the programme glitch two minutes after launch? No! Did they add any new features? No! Did they fix the layout issue after loading a new page? No!
+
+Roll everything back and
+
+fire
+
+the man who ordered this.",complaint,
+"How does Notion have AI but no autocorrect??? Adding to the list of ""How does Notion have AI but not ____"" posts, but this one is especially baffling to me. It feels like jumping from using morse code to video calls but not having a way to just have a phone call.
+
+",complaint,
+"I've been using Notion for the past 5 years and really love their UI, however, it seems that the core functionality of a document storage system (search) is not working properly.
+
+I first realized this while doing a general search for certain keywords across my entire Notion - it is not showing all results, only some partial ones.
+
+Today I also realized that the keyword search is broken even for individual pages:
+
+Notion's search returns 1 result for the keyword ""staff"" while Chrome's search shows 4 results (which is the correct amount).
+
+Hope all feedback in this subreddit is a wake up call for their team, I really appreciate their product but it seems like they stopped trying and improving the product.
+
+I decided to completely migrate to Claude Code + git as I've seen far better results with this setup.",complaint,
+"My use case is really simple. I am a contractor, and I invoice monthly. Since I already keep project notes and tracking in Notion, I thought it would be nice if I could also add my hours worked and calculate my invoice from that.
+
+I created a database and added columns for date, task, hours worked, and cost. The cost was simple, just a reference to the hours worked * my hourly rate with a sum at the end.
+
+The hours worked gave me such a headache. I know that what I want to do is possible because I've seen it before, but trying to find the right information was too difficult and the Notion documentation was not helpful. Note that this isn't a post about what is/isn't possible, but a complaint about how unecessarily difficult simple tasks are.
+
+I wanted to be able to input time as hh:mm and then have that automatically display as a decimal for easy conversion and billing. I'm aware that I could simply have created two columns, one with the input and the other with the decimal, but I often work on small screens and I wanted to save on horizontal scrolling as much as possible.
+
+No matter what I tried, I simply couldn't make it work. I Googled a bunch of stuff which didn't help and wasn't relevant to my use-case, and I even used up my free AI uses which worked except that it output as text so I couldn't total it at the bottom of the column.
+
+After 2 hours I decided to just make the damn thing in Google Sheets. It took me 10 minutes to set up and have it working perfectly.
+
+I'm starting to really hate how anything even slightly complex either takes forever or just isn't possible. I don't want to have to become a programmer to get a simple invoice working. I guess it's just the price you pay for an app that 'does it all'. It just can't do it well.",complaint,
+"Every other day when i open the app , there is new update on windows desktop app.. I am really tired.. its just a roadblock right in the very morning of start to do something productive. spoils the entire mood.
+
+I searched , but couldnt find a way to disable updates.
+
+Wish there is some LT version of notion.",complaint,
+"I despise the view name background. it looks so out of place. i wish it was only visible while hovering, and even then, a less rounded one would be better (like the edit filters/new page buttons here). it used to look SO much better, now it's only making me avoid using multiple views so i can only see the database title.
+
+thats all i had to say. it's been bugging me like crazy.",complaint,
+"Just wanted to express my frustration at the steaming pile of shit that is Notion AI.
+
+It can't cope with being asked to reformat a single page of material. It often deletes things from the text despite being given a constraint to do the opposite.
+
+I hate it. Waste of time and certainly a waste of $ if you spent any on it.",complaint,
+"Pasting math works terribly. I've been spending hours for the last couple years creating equation blocks because notion just can't parse these ones automatically when copying from anywhere else, I am about to unsubscribe if this doesn't get fixed soon",complaint,
+"Just coming to say I wish we had more rich and deeper colors. LOL, Dark Mode is pretty; Light Mode not so much. Actually, it's more the highlight colors I wish were better.
+
+Do the people at Notion read this?",complaint,
+"Apparently, Notion has decided to completely remove the home button from the app control buttons bar, practically making it impossible to quickly jump back to the main menu.
+
+Instead, the AI button is now a large ""Ask AI"" button, which practically takes up the entire space, which I find completely useless.
+
+I was just using Notion on my iPhone in the gym, and it took me several taps on the back arrow button in a row just to get back to the main screen.
+
+Am I missing something here? How does this make any sense at all?
+
+Is there any other way now to quickly return back to to the main menu now that I'm not aware of?
+
+I use Notion on my phone all the time, which is already not the greatest experience, but this honestly takes the frustration to a new level.
+
+Sometimes I really wonder if anyone at Notion is actually using the mobile app in daily life, given the poor state it has been in basically forever...",complaint,
+"It's so laggyyy
+
+",complaint,title-only post (no body text)
+"DAE have this problem with Notion on iPhone or iPad? When you basically dictate some text, everything is fine at first and then, when you switch off the dictation, suddenly about 20 percent of words disappear in random spots across your dictated text?
+
+(Just in case, I’m NOT talking about any Notion AI stuff, but plain old dictation on Apple devices - basically typing text with your voice in regular text blocks or comments).
+
+Not sure if this is Notion’s bug or Apple’s (because I’ve noticed that dictation works differently in different apps in the same device), so I don’t even know where (and whether) to try and fix that.",complaint,
+"I’ve been using Notion for years, ever since about 2021 when I first saw a Thomas Frank Explains video breaking down how versatile it was. I recommended it constantly. One app that worked across phone, PC, and tablet, perfect for organizing thoughts, notes, and projects.
+
+In 2022, I signed up for the paid subscription to access extra features and their built-in AI for more complex templates. I kept it until 2024, when I lost my job and had to cancel, along with a few other subscriptions. I figured I’d come back once things stabilized, because I genuinely thought it was a solid product.
+
+In 2025, I tried to return to Notion to retrieve an old file, an inventory list for my business. Instead, I discovered I was completely locked out. Over a hundred notes, contacts, surveys, ideas, all inaccessible. Meanwhile, my partner, who had only ever used the free version, could still access her account without issue.
+
+After several emails with what was clearly an AI support bot, I learned that if you cancel a paid subscription, Notion locks your account for a full year. That didn’t sit right with me, so I thought I’d just pay for a month to recover my notes. Turns out that’s not an option. I was told I’d need to pay for both the current year and the previous year, including 2024, when I didn’t use the app at all. Two years just to access my own data. Completely anti-consumer.
+
+Eventually, the bot informed me I could download my data as a ZIP file buried in the settings. It took time, but I did manage to recover everything. Still upset, I reviewed my past billing and noticed my subscription cost had increased by about $100 each year from 2021 to 2023.
+
+Support claimed this was because I had added two additional users to my account. I absolutely did not. Not once. I was never notified, never warned, and never told I’d be paying for anyone else. When I asked who these users supposedly were, they sent me two emails: one belonging to a friend who never used Notion, and another that looked like a random, gibberish scam address.
+
+I emailed repeatedly, escalated the issue, and eventually reached what seemed like a real human in their finance department. The response never changed: “This falls outside our 30-day refund window.” No refund. No accountability. Nothing.
+
+I honestly feel terrible for ever recommending this app. After dealing with their support and billing practices, I’m exhausted and done trying.",complaint,
+"They are giving updates on every alternate day, I know devs you all are working but do not make me shift to any other shyt, I love notion and let it be same. I do not need any small updates and decrease frequency please please.
+",complaint,
+"I think I'm going to have to move apps. they're ai feature is nice for formatting but it is not intuitive enough. it makes a ton of mistakes and has even deleted important stuff for me.
+
+$24 now is absolutely absurd to be honest. that's more then double. am I the only one that feels like this?? it is ruining the whole thing. I can't justify that amount.",complaint,
+"I do not get the over complication of not being able to make a simple recurring task in the Calendar. It's been my biggest annoyance, mostly because my google account can make a recurring task in Notions calendar... how does this make sense. It's a third party (passive) integration that works better for something than your own platform. So I need to pay for automations due to the crappy ""Calendar"".
+
+No, a recurring template does not work since if I want something to happen every day at 9 AM it makes you choose a date if you pick the time; so you can't chose the Today variable to make use of the creation time. I will just keep creating on a static date/time. Totally get I am using it for free and it's a free thing but I want to complain. The aspect of google just working makes it hurt more, there is a simple repeat toggle on the google account.",complaint,
+"I used to love using notion. I used it for schoolwork, budgeting, and for a work to-do list. Now that they are basically an AI site, I can’t use it at work, which is the only place I have been using it recently. I loved notion when it was a simple site with lists, graphics, and everyone had to use their creativity to make templates. I wish they didn’t fall into this full AI site. If anyone knows any alternatives that don’t use AI, please let me know.
+
+",complaint,
+"Notion Maps is very badly implemented like a high schooler work during lunch time.
+
+First I understand they wanted to be cheap but doenst want look cheap, so they use splunk maps (tf with his choice?) it has very few places database. better to use openstreetmaps which have more place data. but again he doesnt want look too cheap.
+
+It's OK. When user type the place they want and it's not exist, the next thing we can try is to browse the map manually and zoom in to see the street name and select location we want. It's very time consuming but OK. The next week they want to be more cheap again by limiting the zoom levels so the street name can't be shown.
+
+So the only posible solution I tried is to input the exact geolocation coordinates. Guess what, it doesn't work, it just selecting the nearest place in that coordinate (most of the time is very far away). If you wanted to be cheap please at least allow geolocation to be inputed. Even this doesn't need much reasoning.
+
+Please explain how does your brain works exactly.",complaint,
+I made a fanfiction bookmark manager ??,showcase,title-only post (no body text)
+"Finally collecting everything I've made with Notion for clients in one place. So cool to see it all together, a lot of work has gone into all that. I can't stop running into new business problems to which Notion is apparently the perfect solution haha
+
+",showcase,
+"Being able to have tabbed blocks + multiple data source views in one database has been amazing! A few years ago I was using markdown checkboxes and layers and layers of nested subpages because I didn't understand the database side of things. It has been a total game-changer for how I track everything! I've been using this for a few weeks, and if I can keep up on it, I might just cancel my TickTick subscription.
+",showcase,
+My Setup ??,showcase,title-only post (no body text)
+Sharing my Notion setup,showcase,title-only post (no body text)
+"Hi everyone! ??
+For those who have been trying to get a custom music player into Notion through Spotify and Apple Music, but have been upset by the preview limits - I found a fun workaround. I'm making this post for people like me who care about this and have hit dead ends over and over. (If you don't find use for it, just scroll!)
+
+I created an account on SoundCloud. Next, I created a custom playlist in Soundcloud. Then I copied the Soundcloud playlist link (not embed link) and put that into Notion using the /embed tool. This is all you need to do if you don't want to customize the look of the player to match your Notion page. If you do ... read on..
+
+I copied the Soundcloud Embed link (not the playlist link in this case). Now, most people put this embed link straight into Notion but this did not work for me at all. Instead, I put the SoundCloud embed link inside a simple HTML file, uploaded that file to Netlify. Netlify gives you a custom link for your HTML (Very important!) Now, when you open the HTML file, it looks like any other webpage but features our Soundcloud playlist only.
+
+?? Small note: when I say ‘SoundCloud embed link,’ I mean the src URL inside the iframe code, not the entire iframe code itself. So starting with https not iframe. So soundcloud gives you <iframe src=""https://w.soundcloud.com/player/?url=..."" ...></iframe> but you only copy the https://w.soundcloud.com/player/?url=... part ??
+
+Copy embed link -> I pasted the link in TextEdit and saved it as an HTML -> Then uploaded HTML file to Netlify -> got Netlify link. I hope I'm explaining it well.
+
+3. Now I took that Netlify link and pasted that into Notion's /embed tool. Our player now shows inside. Adjust sizing as needed.
+
+4. To alter the colors and style of the player, I have the Stylus browser extension. This allows you to upload custom CSS to any website. Because our embed link is now our own website via Netflify's link, we can play with colors and styles.
+
+5. In stylus, I put the URLS matching the regexp to soundcloud\.com/player/.* .. This targets the music player. I did all my custom colors and alterations there. For any coding, I used ChatGPT. Simply screenshotting the player and asking ""what is the CSS to change the colors to pink, or to change the icon to a heart etc"". I pasted that all into Stylus (Go one by one. If something isn't working, I just told ChatGPT to debug.)
+
+6. For the border around my player, This is custom CSS in Notion through a separate Stylus CSS file. I asked ChatGPT to give me a gingham border.
+
+It took me hours to figure out everything but now it works seamlessly and looks great too! I can play full songs and have my custom playlist in Notion. It is not perfect (some songs not on Soundcloud but i just wanted some game instrumentals, not big artists) but its the closest Ive found. Thats why I wanted to share with you. I hope it can save you hours ??",showcase,
+"I made a Zotero linked genealogical library with a graphic interface. I have used Zotero for years both professionally and personally. But it isn't the best for sharing. So I decided on Notion for sharing with other family genealogists.
+
+",showcase,
+"I got a lot of Claude messages - so here's a dashboard. How's it going. As a lot of you have been messaging me about Claude, I figured I would share a version of my dashboard & give it to you guys for free.
+
+I’ve been getting a lot of questions about the MCP, Claude skills, plugins and the different types of connections. You can find those on the left. I also integrated tasks and projects, so you can use it as a full system if you don’t have anything.
+
+I've tried to incorporate everything I was getting messages about.
+
+If there's anything I missed, you can let me know.
+
+I have a decent amount of DMs currently and I get more daily, but if you have any questions, still feel free to reach out. I'm currently working on some ways to help groups of people at once.
+
+I also added a Claude code introduction course for beginners.
+Everything's free. Making sure you don't fall behind in this new era of AI.
+
+Link to dashboard: https://www.thatvibecoder.io/notion-starter-kit
+My handle online is ThatVibeCoder if you have any questions.",showcase,
+"Rate My Notion Setup! What's your opinion on my simple setup for tasks, planning, projects & habits.
+
+",showcase,HARD CASE: showcase vs question. Asks for ratings/opinions but primary act is sharing a setup. Labeled showcase because sharing is dominant.
+Notion Setup Dump!,showcase,title-only post (no body text)
+"made a skincare products tracker. ptr 2 making my notion life os - theres quiz and will summarize your skin type and concerns based on your answer, add button adds new item, restock changes the property to instock, the am pm formula is based on the product so you just need to add the product name in the list, overview is a gallery view that includes all products tried based on your rating thats all. may you all accomplish everything your little hearts desire this upcoming year. i hope happiness and peace finds everyone as well. i wish there was option to hide filters & sorts and multiple database view titles are applied to everyone
+
+",showcase,
+"Been lurking here for a while and finally have something worth sharing.
+
+I was in a long job search earlier this year and got tired of tracking everything across random spreadsheets and notes apps. Built this in Notion over a few weeks and it genuinely helped me stay on top of everything.
+
+It has an application tracker with a kanban board, a page for each role where I kept my STAR stories and interview notes, a networking log so I stopped forgetting to follow up with people, and an offer comparison when I finally got to that stage.
+
+Nothing fancy, just something that actually worked for me. Duplicating it to your workspace takes about 30 seconds.
+
+If anyone wants it I posted it for free on Gumroad — link in comments.",showcase,
+"I didn’t expect this, but this simple Notion setup actually helped me stay consistent
+
+I’ve been working on a small startup project recently, and like most people I kept overcomplicating everything… trying different tools, switching systems, wasting time.
+
+So I ended up building a very simple Notion workspace just for myself.
+
+Nothing fancy, but it includes:
+
+a basic CRM to track people I reach out to
+
+a clean task + weekly planning system
+
+a page to organize all the tools/resources I use
+
+a simple way to keep track of ideas without losing them
+
+What surprised me is how much it actually helped me stay consistent. I stopped jumping between tools and just focused on execution.
+
+It’s not one of those “aesthetic” templates, it’s more practical and built for actually getting things done.
+
+If anyone here is building something and wants to try it, I can share it ??",showcase,
+"After trying every Notion template and abandoning them all, I built my own from scratch with one rule: it has to work on my worst days, not just my best days.
+
+The three things that made the biggest difference:
+
+1. Energy-based task sorting instead of priority-based Instead of ""what's most important?"" (impossible to answer when overwhelmed), I ask ""what can I actually do right now given my energy?"" Low energy = tasks under 15 min only. High energy = anything goes.
+
+2. Brain dump inbox with zero organization pressure One place to throw any thought, task, or worry. No categories, no tags, no immediate organization. Once a week I sort it. That's it.
+
+3. Habit tracker with no streak resets Tracks all-time completion rate instead of current streak. Missing a day doesn't erase progress visually. Completely killed the shame spiral for me.",showcase,
+I built a Solo Leveling Daily Quest system on Notion for my strength training.,showcase,
+"I’m an engineering student who spent 223 days building The Z-Axis—a 35-chapter digital experience in Notion designed to be a vertical dive into the self. I made the ""Audio-Architecture"" (integrated with tracks like Hans Zimmer and Arctic Monkeys) more immersive.
+
+This project represents my transition from the horizontal ""Robot"" world into a more profound, scientific dive into digital design.
+
+I’m giving away 5 full-access keys for honest feedback and reviews to help me refine this system.
+
+The link is pinned in the comments Section of this post. Please check out this guy and do leave a review so that i can work on my flaws and better myself.",showcase,
+"Made this cos I thought life was moving way tooo fast and that days were like seconds long. As the title says, recently I have been feeling like I only see the morning light and then straight away darkness -- the day in between seems to like collapse into seconds. I genuinely thought I was going crazy so I searched if this was an actual thing -- apparently as adults because we go through the same routines without any novelty - time seems to go by faster / while as children everything was new so time felt longer cos our brain created more mental time stamps (?) lmao so anyways I created this to kind of force myself into trying new things everyday // cos the whole years pass by like seconds thing was giving me an existential crisis. Anyways, lmao just wanted to share it with everyone.
+
+",showcase,
+"You know that moment when Monday hits and you realize your entire week is being held together by sheer willpower, 3 half-empty coffee cups, and a to-do list that’s somehow both too short and too long?
+
+Yeah. That was me. Every week.
+
+So I made myself a Notion “Weekly Reset” ritual — it takes 15 minutes on Sunday, stops me from forgetting important stuff, and makes me look like I have my life together (keyword: look).
+
+It’s basically a dashboard where I dump everything from “buy toothpaste” to “finish client project” so I can start Monday without the mental chaos of remembering things at 2 AM.
+
+Been using it for 3 months and haven’t missed a single deadline. Still occasionally miss lunch though — some problems Notion can’t fix.
+
+Screenshot attached for a quick sneak peek. If you want it, here’s the public link — totally free.
+
+https://fanatical-silica-5e3.notion.site/15-Minute-Weekly-Reset-230e9d731cf0808c9897f4bb667dc860",showcase,
+"Hey folks! ??
+
+After trying dozens of Notion setups (and abandoning most of them ??), I decided to build my own system from scratch — and it's been a game changer for how I manage my notes, ideas, and resources.
+
+It’s called Master Organized Notes, and it’s designed to help you turn a messy pile of notes into a clean, scalable, and personalized knowledge base.
+
+The core features:
+
+? A master database to hold everything in one place
+
+??? Smart tagging with parent & child tags (so related ideas stay connected)
+
+??? Auto-organized tag pages using filtered views — like a navigation hub for your brain
+
+?? Inbox, Archive, and full customization options
+
+?? Best practices so your system stays useful over time, not just at the start
+
+Whether you're a student, creator, or someone building a second brain — this might help you get (and stay) organized.
+
+I’ve attached a few screenshots to show how it works in practice:
+
+Full overview of the system
+
+A real note page with tags
+
+Category view showing all related notes
+
+Let me know what you think or if you have questions — happy to share more details or improvements you’d suggest!",showcase,
+We made an extension that turns your notes into flashcards (with collaboration + syncing),showcase,
+"I made a Content Hub OS for solely managing and organizing your contents, FREE for the next 24hrs. Download it here: https://www.desbyseb.com/l/content-hub-os",showcase,
+i made custom widgets for notion to help me build habits,showcase,
+i made a dashboard for me & my boyfriend!,showcase,title-only post (no body text)
+"I made some dividers if you’d like them, the link will be below the picture, pls let me know what you think :)",showcase,
+"The ultimate project manager I made and decided to share :). Grab it here: jansgraphics.gumroad.com/l/projectos
+
+",showcase,
+"Look guys I made one again. The d is missing lmao
+
+",showcase,
+made a cute cookbook that made me enjoy cooking and baking <3,showcase,
+"Hello, I've made a fan-video for Notion. Hope you like it ??",showcase,
+Just made my Notion doc interactive with embedded surveys – feels surprisingly native ??,showcase,
+"I quit smoking weed recently, and boy was it hard. So I made a Notion Dashboard to help me stay sober. What do you think?",showcase,
+Check out the new LoFi Journaling Notion board that i made ?,showcase,
+i updated my notion and made a template :),showcase,title-only post (no body text)
+Tracking Habits With NFC Tags,showcase,title-only post (no body text)
+my 2021 homepage setup ?,showcase,title-only post (no body text)
+my reading tracker in Notion :),showcase,title-only post (no body text)
+Notion Icons,showcase,title-only post (no body text)
+"I'm a designer, here's my studio ghibli-inspired setup!",showcase,
+My Notion Home Screen Setup,showcase,title-only post (no body text)
+my free Notionpedia template for learning Notion,showcase,title-only post (no body text)
+"After 2 years of work, I can safely say that I successfully turned my life into a video game (RPG)",showcase,
+A simpler way to use notion,showcase,title-only post (no body text)
+Crafting a pure notion formula magic,showcase,title-only post (no body text)
+I curated a list of 100+ resources for anyone who use Notion.,showcase,
+my attempt at a simple student hub!,showcase,title-only post (no body text)
+I've created a database of my favorite Notion templates for free (Link in the comments),showcase,
+Who doesn’t like shortcuts? ??,showcase,title-only post (no body text)
+Notion Journal Fail,showcase,title-only post (no body text)
+"My ""new"" homepage (I am a writer)",showcase,title-only post (no body text)
+i love seeing how others use notion so i wanted to share some pages from my personal dashboard :),showcase,
+Wait did you guys know we can use animated SVG in Notion? I’m loving it.,showcase,
+"Found a way to make custom colors on notion, here are the codes and example of how to do it!",showcase,
+all-in-one pink & cute university dashboard setup ? all gfx are mine!,showcase,
+Beautiful habit tracker using calendar heat maps on Notion,showcase,
+Aesthetics Student Planner-ALL-IN-ONE student school planner- Free notion template,showcase,
+I made a Python script that collects your saved Reddit posts and comments to a csv file so that you can import them to Notion!,showcase,
+"My new, clean, dark workspace",showcase,title-only post (no body text)
+My investment dashboard with Notion,showcase,title-only post (no body text)
+welcome to my little garden!! ????,showcase,title-only post (no body text)
+My notion start page with everything I need and a very pleasing color scheme :),showcase,
+I've compiled a list of +150 Notion resources and tools to assist you in getting the most out of Notion.,showcase,
+"My task management, quick happy with it now!",showcase,title-only post (no body text)
+?? music player widget ??,showcase,title-only post (no body text)
+here's my personal dashboard - using it as a nice-to-look-at wiki moreso than a planning tool! everything work related will go onto a different dashboard since i want to set clear boundaries for myself,showcase,
+Built a tool to visualize my Notion Budget Planner Data (with the new API),showcase,
+Played around a bit too much,showcase,title-only post (no body text)
+"As we wrap up the year, here's a peek at my 2023 dashboard! ?????",showcase,
+"After 1 year of using the same dashboard, I decided to optimize. It's not really mobile friendly, but I like the cramped/readable balance.",showcase,
+Free Headers!,showcase,title-only post (no body text)
+sharing the dashboard & planner i use as a college student! i think i'm finally happy with my system,showcase,
+New finance dashboard for 2022,showcase,title-only post (no body text)
+Finally happy with my notion template,showcase,title-only post (no body text)
